@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    background: #FFFDF3;
+    color: rgba(51, 51, 51, 0.68);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFF;
+    padding: 12px 120px ;
+    box-shadow: 0 0 10px rgba(173, 168, 168, .2);
+}
+
+nav img {
+    max-height: 31px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgba(51, 51, 51, 0.68);
+    font-weight: 600;
+}
+
+nav ul li img {
+    max-height: 44px;
+}
+
+/* Akhir Navbar */
+
+section {
+    margin-left: 120px;
+    margin-right: 120px;
+    margin-top: 64px;
+    border-radius: 12px;
+}
+
+/* Section Hero */
+section.container {
+    position: relative;
+    padding-left: 140px;
+    padding-right: 140px;
+}
+
+.hero-bg {
+    background-image: url(hero.jpg);
+}
+
+section.container .overlay {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: cover;
+    inset: 0;
+    filter: brightness(.2);
+    border-radius: 10px;
+}
+
+section.container .title {
+    min-height  : 400px;
+    position: relative;
+    color: #fff;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+section.container .title .description h1 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 48px;
+}
+
+section.container .title a {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+section.container .title .cta {
+    padding: 10px 26px;
+    color: #fff;
+    background-color: rgba(62, 207, 76, 1);
+    border-radius: 10px;
+    border: 1px solid rgba(33, 33, 33, .2) ;    
+}
+/* Akhir Hero */
+
+
+/* Main page */
+.main-page {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* title main page */
+.title-2 h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 32px;
+    color: #333;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 12px 0;
+}
+
+
+/* list course */
+.menu-course {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 32px;
+    column-gap: 24px;
+
+}
+
+.menu-course .gmbr {
+    width: 100%;
+    max-height: 193px;
+    border-radius: 10px;
+    box-shadow: 0 0 1px 1px rgba(33, 33, 33, .2) ;
+}
+
+div.course-1 {
+    max-width: 384px;
+    padding: 20px;
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 1px 1px rgba(33, 33, 33, .2);
+}
+
+div.description-page h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 18px;
+    color: #333;
+}
+
+.avatar {
+    display: flex;
+    gap: 10px;
+}
+
+.desc-ava h4 {
+    color: #333;
+}
+
+.group-rate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rating {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.rating h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: rgba(62, 207, 76, 1);
+}
+/* akhir main page */
+
+/* latter menu */
+.latter-bg {
+    background-image: url(/asset/newsltr.jpg);
+}
+
+.latter-container {
+    margin: auto;
+    max-width: 525px;
+}
+
+.latter-title h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+}
+
+form.input-latter{
+    width: 100%;
+    position: relative;
+}
+
+form.input-latter input {
+    width: 100%;
+    max-height: 58px;
+    border-radius: 10px;
+    padding: 18px 160px 18px 32px;
+    font-size: 16px;
+    color: #333;
+}
+
+form.input-latter button {
+    position: absolute;
+    max-height: 42px;
+    border-radius: 10px;
+    top: 15%;
+    transform: translatex(-110%);
+    padding: 10px 26px;
+    background-color: rgba(255, 189, 58, 1);
+    font-size: 16px;
+    font-weight: 700px;
+    color: #fff;
+    border: 0 ;
+}
+
+/* Footer */
+
+footer {
+    padding: 60px 120px;
+    background-color: #fff;
+    margin-top: 64px;
+    box-shadow: 0 0 4px 1px rgba(58, 53, 65, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-1, .footer-3 {
+    margin: auto;
+ }
+
+.footer-1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-group-1 {
+    width: 352px;
+}
+
+.footer-group-1 .footer-address {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: rgba(34, 35, 37, 1);
+}
+
+.footer-group-1 .footer-address h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.footer-group-2 {
+    display: flex;
+    gap: 48px;
+}
+
+.footer-group-2 h4 {
+    color: #333;
+    font-weight: 700;
+}
+
+.ft-list {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.ft-list a {
+    text-decoration: none;
+    color: rgba(51, 51, 51, 0.68);
+}
+
+
+.footer-2 {
+    margin: 20px 0;
+    padding: 0;
+    height: 33px;
+    background-color: #fff;
+    box-shadow: 0 1px 1px rgba(58, 53, 65, 0.12);
+}
+
+.footer-3 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-3 .logo-medsos {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+
+  /* GLOBAL */
+  section {
+    margin: 32px 16px;
+    font-size: 14px;
+  }
+  
+  h3, h4 {
+    font-size: 16px;
+  }
+
+  /* NAVBAR */
+  nav {
+    padding: 12px 16px;
+  }
+
+  nav ul li:first-child {
+    display: none; /* sembunyikan "Kategori" */
+  }
+
+  /* HERO */
+  section.container {
+    padding: 0;
+  }
+
+  section.container .title {
+    height: auto;
+    padding: 40px 16px;
+  }
+
+  section.container .title .description h1 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  section.container .title .description p {
+    font-size: 14px;
+  }
+
+  section.container .title .cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* LIST KATEGORI */
+  .list-course ul {
+    overflow-x: auto;
+    gap: 16px;
+  }
+
+  .list-course ul li {
+    white-space: nowrap;
+  }
+
+  /* COURSE CARD */
+
+  .menu-course .gmbr {
+    max-width: 84px;
+    max-height: 84px;
+    border-radius: 10px;
+  }
+  .course-header {
+    display: flex;
+    gap: 10px;
+  }
+
+  .description-page p {
+    display: none;
+  }
+
+  /* NEWSLETTER */
+  .latter-container {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  form.input-latter input {
+    padding: 16px;
+  }
+
+  form.input-latter button {
+    position: static;
+    max-height: 48px;
+    transform: none;
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 40px 16px;
+  }
+
+  .footer-1 {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .footer-group-2 {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .footer-3 {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
